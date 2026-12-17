@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6efe9;
+    color: #2c1e16;
+    line-height: 1.5;
+    padding: 20px 14px;
+}
+
+.menu-container {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(74, 44, 28, 0.12);
+}
+
+header {
+    background-color: #4a2c1c;
+    color: #fdf8f4;
+    text-align: center;
+    padding: 28px 20px;
+    border-bottom: 4px solid #c99768;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+}
+
+header p {
+    font-size: 0.9rem;
+    color: #e6d5c8;
+    margin-top: 6px;
+    letter-spacing: 1px;
+}
+
+.category {
+    padding: 20px 22px 6px;
+}
+
+.category-title {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #4a2c1c;
+    border-bottom: 2px solid #e8d8ca;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    font-family: Georgia, serif;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 4px;
+    border-bottom: 1px dashed #e6d9cd;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item-name {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #2c1e16;
+}
+
+.item-price {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #4a2c1c;
+    background-color: #f4ebe2;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-left: 12px;
+    white-space: nowrap;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #7c6253;
+    background-color: #faf5f0;
+    margin-top: 16px;
+    padding: 16px;
+    border-top: 1px solid #e8d8ca;
+}
